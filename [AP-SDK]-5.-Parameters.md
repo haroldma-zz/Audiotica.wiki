@@ -4,6 +4,6 @@
 
 Depending on the plugin type, it will provide access to corresponding parameters.
 
-### Exmaple
+### Example
 
 	var songTitle = autc.params.title;
