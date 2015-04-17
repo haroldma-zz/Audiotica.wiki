@@ -1,6 +1,6 @@
-## autc object
+## The home of the Audiotia SDK. (autc)
 
-The home of the Audiotia SDK.
+The entire SDK is made available in the `autc` object on the plugin scope.  The SDK is loaded uniquely for each plugin session, to prevent the app reaching outside the sandbox.
 
    Member     |  Description
 ------------- | -------------
