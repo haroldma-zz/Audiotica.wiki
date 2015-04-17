@@ -8,13 +8,13 @@ To make it easier for developers the SDK has `autc.http`, which bypasses the Cro
 
 * Each request made by `autc.http` uses the user-agent *Audiotica-Plugin-Bot/v1.0*.
 
---|--
-`method`: Supports *GET*, *POST*, *PUT*, *DELETE and *HEAD*.
-`url`: The request url.
-`parameterDictionary` (optional): A key-value pair that will be parsed as a Form-Encoded string placed in the body or query string (for *GET* requests). ie: { q:"something" }
-`successCallback(responseText, headers)` (optional): Called if the response of the 
-request indicates a succes code. 
-`errorCallback(responseText, headers)` (optional): Called if the response of the request indicates an error code. 
+  Name        |  Description
+------------- | -------------
+method        |  Supports *GET*, *POST*, *PUT*, *DELETE and *HEAD*.
+url           |  The request url.
+parameterDictionary (optional)  |  A key-value pair that will be parsed as a Form-Encoded string placed in the body or query string (for *GET* requests). ie: `{ q:"something" }`
+successCallback(responseText, headers) (optional)  |  Called if the response of the request indicates a success code.
+errorCallback(responseText, headers) (optional)  |  Called if the response of the request indicates an error code. 
 
 ## Example
 
