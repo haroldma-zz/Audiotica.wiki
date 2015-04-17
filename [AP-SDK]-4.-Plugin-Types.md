@@ -2,17 +2,6 @@
 
 Different ideas have different needs and the variety of plugin type helps with making each of the plausible.
 
-### Lyrics
-
-Audiotica will request lyrics from each provider until one returns the string containing them.
-
-  Name        |  Description
-------------- | -------------
-params        |  name:*string* and artist:*string*
-return type   |  *string* (lyrics text)
-max time      |  *30* seconds
-
-
 ### Mp3 Provider
 
 Expand *Audiotica's* music reach by adding more providers.
@@ -23,6 +12,15 @@ params        |  *title*:string and *artist*:string
 return type   |  *song*[]
 max time      |  *30* seconds
 
+### Lyrics
+
+Audiotica will request lyrics from each provider until one returns the string containing them.
+
+  Name        |  Description
+------------- | -------------
+params        |  name:*string* and artist:*string*
+return type   |  *string* (lyrics text)
+max time      |  *30* seconds
 
 ### Triggered
 
