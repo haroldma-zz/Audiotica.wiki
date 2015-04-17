@@ -10,11 +10,11 @@ To make it easier for developers the SDK has `autc.http`, which bypasses the Cro
 
   Name        |  Description
 ------------- | -------------
-method        |  Supports *GET*, *POST*, *PUT*, *DELETE and *HEAD*.
-url           |  The request url.
-parameterDictionary (optional)  |  A key-value pair that will be parsed as a Form-Encoded string placed in the body or query string (for *GET* requests). ie: `{ q:"something" }`
-successCallback(responseText, headers) (optional)  |  Called if the response of the request indicates a success code.
-errorCallback(responseText, headers) (optional)  |  Called if the response of the request indicates an error code. 
+`method`        |  Supports *GET*, *POST*, *PUT*, *DELETE* and *HEAD*.
+`url`           |  The request url.
+`parameterDictionary` (optional)  |  A key-value pair that will be parsed as a Form-Encoded string placed in the body or query string (for *GET* requests). ie: `{ q:"something" }`
+`successCallback(responseText, headers)` (optional)  |  Called if the response of the request indicates a success code.
+`errorCallback(responseText, headers)` (optional)  |  Called if the response of the request indicates an error code. 
 
 ## Example
 
