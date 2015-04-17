@@ -4,11 +4,11 @@ The SDK helps developer extend the Audiotica app in various ways.  There are var
 
 
 ### [Plugin Types](https://github.com/zumicts/Audiotica/wiki/%5BAP-SDK%5D-4.-Plugin-Types)
-***
+
 #### Metadata providers
 
 What makes Audiotica so special is how it is self sustain, it doesn't rely on one server to gather is data.  To take this feature to another level, developers can create metadata providers for specific services.
-
+***
 #### Mp3 Providers
 
 The match engine is not in charge of gathering links but filtering possible matches out of the results the mp3 services provide.  This makes it possible for developers to build mp3 providers without worrying about filtering or sorting matches.
