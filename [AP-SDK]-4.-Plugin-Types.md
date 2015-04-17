@@ -8,7 +8,7 @@ Audiotica will request lyrics from each provider until one returns the string co
 
   Name        |  Description
 ------------- | -------------
-params        |  title:*string* and artist:*string*
+params        |  name:*string* and artist:*string*
 return type   |  *string* (lyrics text)
 max time      |  *30* seconds
 
