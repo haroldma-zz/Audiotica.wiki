@@ -9,7 +9,7 @@ isProduction  | If the plugin is running in a production environment.
 sessionId     | The identifier of the current session.
 http          | HTTP networking helper that bypasses cross-origin policies.
 settings      | Store and read settings for your plugins.
-parameters    | Parameters passed to the plugin.
+params    | Parameters passed to the plugin.
 profile       | Access device id, cloud profile and device type (requires permission).
 toast         | Non-obtrusive notifications.
 asyncFinish   | Return value for asynchronous plugins.
